@@ -10,3 +10,6 @@ Data analysis of a Netflix titles dataset using Python, Pandas and Streamlit.
     pip install -r requirements.txt
     python task1_cleaning.py
     streamlit run app.py
+## Live Project
+
+[Click Here to View Netflix Data Analysis Dashboard](https://netflix-data-analysis-mxcapchpdavktrpbwqnsj7.streamlit.app/)
